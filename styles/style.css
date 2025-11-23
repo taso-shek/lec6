@@ -1,23 +1,37 @@
 header {
-	background-color: darkred;
-    padding: 20px 0;
-    position: fixed;
-    width: 100%;
+	padding: 20px 0;
+	position: fixed;
+	width: 100%;
+	z-index: 1;
+	display: inline;
 }
+
 
 li {
-	color: white;
 	display: inline-block;
 	margin-left: 30px;
+	transition: .5s;
+	font-size: 11px;
 }
 
-img {
-	vertical-align: middle;
+li:hover {
+	font-size: 20px;
+	color: darkgrey;
+	cursor: pointer;
 }
 
 nav {
 	display: inline-block;
 	vertical-align: middle;
+}
+
+h1{
+	font-weight: 700px;
+	font-size: 24px;
+	display: block;
+	left: 137px;
+	top: 76px;
+	position: relative;
 }
 
 .container {
@@ -26,40 +40,22 @@ nav {
 	margin: 0 auto;
 }
 
-section {
-	height: 2000px;
-	font-size: 40px;
-	font-weight: bold;
-	padding-top: 100px;
-}
-
-.relative {
-	width: 300px;
-	height: 300px;
-	background-color: pink;
+.card {
+	margin-top: 100px;
 	position: relative;
+	display: inline-block;
 }
 
-.absolute {
-	width: 100px;
-	height: 100px;
+.text {
 	position: absolute;
+	top: 32px;
+	left: 115px;
+	transform: translate(-50%, -50%);
+	color: white;
+	font-weight: 700;
+	font-size: 20px;
 }
 
-.red {
-	background-color: red;
-	top: 0;
-	left: 0;
-}
-
-.green {
-	background-color: green;
-	top: 50px;
-	left: 50px;
-}
-
-.blue {
-	background-color: blue;
-	top: 100px;
-	left: 100px;
+body {
+	background: whitesmoke;
 }
